@@ -1,0 +1,6 @@
+{
+  "name": "RELOOP",
+  "description": "Indian e-waste marketplace connecting customers, verified local collectors, authorized recyclers, and platform administrators in a unified frontend prototype.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
